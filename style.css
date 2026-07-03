@@ -1,0 +1,602 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+
+    background: #020617;
+    font-family: Poppins, sans-serif;
+    overflow: hidden;
+    color: white;
+
+}
+
+.hero {
+
+    height: 100vh;
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    text-align: center;
+
+    position: relative;
+
+}
+
+.content {
+
+    z-index: 10;
+
+    animation: fade 2s;
+
+}
+
+h1 {
+
+    font-size: 70px;
+
+    font-family: "Dancing Script";
+
+    margin-bottom: 20px;
+
+}
+
+p {
+
+    font-size: 22px;
+
+    line-height: 1.8;
+
+    color: #ddd;
+
+    margin-bottom: 35px;
+
+}
+
+button {
+
+    padding: 18px 40px;
+
+    font-size: 20px;
+
+    border: none;
+
+    border-radius: 40px;
+
+    background: #ff4f8b;
+
+    color: white;
+
+    cursor: pointer;
+
+    transition: .4s;
+
+}
+
+button:hover {
+
+    transform: scale(1.1);
+
+    box-shadow: 0 0 30px #ff4f8b;
+
+}
+
+.moon {
+
+    position: absolute;
+
+    width: 220px;
+
+    height: 220px;
+
+    background: #fff;
+
+    border-radius: 50%;
+
+    top: 70px;
+
+    right: 80px;
+
+    box-shadow: 0 0 80px white;
+
+    animation: float 5s infinite ease-in-out;
+
+}
+
+@keyframes float {
+
+    0% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-20px);
+    }
+
+    100% {
+        transform: translateY(0);
+    }
+
+}
+
+@keyframes fade {
+
+    from {
+
+        opacity: 0;
+        transform: translateY(30px);
+
+    }
+
+    to {
+
+        opacity: 1;
+        transform: translateY(0);
+
+    }
+
+}
+
+/* ---------- Stars ---------- */
+
+.star {
+    position: absolute;
+    width: 2px;
+    height: 2px;
+    background: white;
+    border-radius: 50%;
+    animation: twinkle 3s infinite;
+}
+
+@keyframes twinkle {
+
+    0% {
+        opacity: .2;
+        transform: scale(1);
+    }
+
+    50% {
+        opacity: 1;
+        transform: scale(2);
+    }
+
+    100% {
+        opacity: .2;
+        transform: scale(1);
+    }
+
+}
+
+/* ---------- Floating Hearts ---------- */
+
+.heart {
+
+    position: fixed;
+    bottom: -50px;
+    font-size: 22px;
+    animation: rise linear forwards;
+    pointer-events: none;
+
+}
+
+@keyframes rise {
+
+    0% {
+
+        transform: translateY(0) rotate(0deg);
+        opacity: 1;
+
+    }
+
+    100% {
+
+        transform: translateY(-120vh) rotate(360deg);
+        opacity: 0;
+
+    }
+
+}
+
+/* ---------- Shooting Star ---------- */
+
+.shooting-star {
+
+    position: fixed;
+
+    width: 140px;
+
+    height: 2px;
+
+    background: white;
+
+    box-shadow: 0 0 20px white;
+
+    transform: rotate(-30deg);
+
+    animation: shoot 1.6s linear;
+
+}
+
+@keyframes shoot {
+
+    from {
+
+        left: -200px;
+        top: 50px;
+
+    }
+
+    to {
+
+        left: 120%;
+        top: 55%;
+
+    }
+
+}
+
+.letter {
+
+    min-height: 100vh;
+
+    padding: 80px 25px;
+
+    display: flex;
+
+    flex-direction: column;
+
+    justify-content: center;
+
+    align-items: center;
+
+    background: #08111f;
+
+}
+
+.letter h2 {
+
+    font-size: 42px;
+
+    margin-bottom: 40px;
+
+    font-family: "Dancing Script";
+
+}
+
+.envelope {
+
+    max-width: 700px;
+
+    background: rgb(17, 81, 208);
+
+    color: #222;
+
+    padding: 40px;
+
+    border-radius: 18px;
+
+    box-shadow: 0 0 40px rgba(255, 255, 255, .2);
+
+    font-size: 20px;
+
+    line-height: 1.9;
+
+}
+
+.gallery {
+
+    min-height: 100vh;
+
+    padding: 80px 20px;
+
+    background: #050b17;
+
+    text-align: center;
+
+}
+
+.gallery h2 {
+
+    font-size: 48px;
+
+    font-family: "Dancing Script";
+
+    margin-bottom: 50px;
+
+}
+
+.photos {
+
+    display: flex;
+
+    flex-wrap: wrap;
+
+    justify-content: center;
+
+    gap: 35px;
+
+}
+
+.card {
+
+    width: 280px;
+
+    background: rgb(209, 25, 25);
+
+    color: #111;
+
+    border-radius: 20px;
+
+    overflow: hidden;
+
+    transition: .4s;
+
+    cursor: pointer;
+
+    box-shadow: 0 0 30px rgba(255, 255, 255, .15);
+
+}
+
+.card:hover {
+
+    transform: translateY(-15px) scale(1.05);
+
+}
+
+.card img {
+
+    width: 100%;
+
+    height: 350px;
+
+    object-fit: cover;
+
+}
+
+.card p {
+
+    padding: 18px;
+
+    font-size: 18px;
+
+    line-height: 1.7;
+
+}
+
+.reasons {
+
+    padding: 100px 25px;
+
+    text-align: center;
+
+    background: #071321;
+
+}
+
+.reasons h2 {
+
+    font-size: 50px;
+
+    font-family: "Dancing Script";
+
+    margin-bottom: 35px;
+
+}
+
+#reasonText {
+
+    font-size: 24px;
+
+    max-width: 700px;
+
+    margin: auto;
+
+    line-height: 1.8;
+
+    min-height: 120px;
+
+}
+
+#reasonButton {
+
+    margin-top: 40px;
+
+}
+
+#footprint {
+
+    position: fixed;
+
+    bottom: 20px;
+
+    right: 20px;
+
+    font-size: 28px;
+
+    cursor: pointer;
+
+    opacity: .15;
+
+    transition: .3s;
+
+}
+
+#footprint:hover {
+
+    opacity: 1;
+
+    transform: scale(1.4);
+
+}
+
+#final-section {
+
+    height: 100vh;
+
+    display: flex;
+
+    flex-direction: column;
+
+    justify-content: center;
+
+    align-items: center;
+
+    text-align: center;
+
+    background: #02040a;
+
+    padding: 30px;
+
+}
+
+.ending-title {
+
+    font-size: 70px;
+
+    font-family: "Dancing Script";
+
+    margin-bottom: 30px;
+
+}
+
+.ending-text {
+
+    font-size: 24px;
+
+    line-height: 2;
+
+    max-width: 700px;
+
+}
+
+#endingScreen {
+
+    position: fixed;
+
+    top: 0;
+
+    left: 0;
+
+    width: 100%;
+
+    height: 100%;
+
+    background: black;
+
+    display: none;
+
+    justify-content: center;
+
+    align-items: center;
+
+    flex-direction: column;
+
+    z-index: 99999;
+
+    color: white;
+
+    text-align: center;
+
+}
+
+#endingScreen h1 {
+
+    font-size: 70px;
+
+    font-family: "Dancing Script";
+
+    animation: fadeIn 3s;
+
+}
+
+#endingScreen p {
+
+    font-size: 28px;
+
+    margin-top: 20px;
+
+}
+
+@keyframes fadeIn {
+
+    from {
+
+        opacity: 0;
+        transform: scale(.7);
+
+    }
+
+    to {
+
+        opacity: 1;
+        transform: scale(1);
+
+    }
+
+}
+
+#loader {
+
+    position: fixed;
+
+    top: 0;
+    left: 0;
+
+    width: 100%;
+    height: 100%;
+
+    background: #020617;
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    flex-direction: column;
+
+    z-index: 999999;
+
+    transition: 1.5s;
+
+}
+
+#loader h1 {
+
+    font-size: 55px;
+
+    font-family: "Dancing Script";
+
+}
+
+#loader p {
+
+    margin-top: 20px;
+
+    font-size: 22px;
+
+    color: #bbb;
+
+}
+
+#musicBtn {
+
+    position: fixed;
+
+    top: 20px;
+
+    left: 20px;
+
+    z-index: 9999;
+
+    background: rgba(255, 255, 255, .15);
+
+    backdrop-filter: blur(10px);
+
+}
